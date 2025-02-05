@@ -9,7 +9,7 @@ To facilitate the implementation of the FishMIP3a workflow, the [FishMIP Regiona
 
 1. Go to the [FishMIP Data Explorer](https://rstudio.global-ecosystem-model.cloud.edu.au/shiny/FishMIP_Input_Explorer/).
 
-2. Under the ‘GFDL model outputs’ tab, select your regional model, the environmental variable of interest (e.g., Sea water Potential Temperature) and any depth bin. Please note the shiny app offers data for the entire water column as a download. You will download a `.zip` folder containing a `.zarr` file with temperature data from 1961-2010 for your model area. Please check the ‘About’ tab on the Shiny app for more info on `zarr` files. 
+2. Under the ‘GFDL model outputs’ tab, select your regional model, the environmental variable of interest (e.g., Sea water Potential Temperature) and any depth bin. Please note the shiny app offers data for the entire water column as a download. You will download a `.zip` folder containing a `zarr` file with temperature data from 1961-2010 for your model area. Please check the ‘About’ tab on the Shiny app for more info on `zarr` files. 
 
 3. Under the ‘Model outputs against observations’ tab, select your regional model, the environmental variable (Sea water Potential Temperature) and any depth bin. You will download a `.zip` folder containing a monthly climatology from i) GFDL and ii) World Ocean Atlas from 1981-2010 for the entire water column, iii) the depth and iv) the area of each grid point within your model area. 
 
@@ -21,7 +21,7 @@ To facilitate the implementation of the FishMIP3a workflow, the [FishMIP Regiona
 
 1. Go to the [FishMIP Data Explorer](https://rstudio.global-ecosystem-model.cloud.edu.au/shiny/FishMIP_Input_Explorer/).
 
-2. Under the ‘Fishing effort and catch data’ tab, select your regional model and the dataset to visualise (Fishing Effort/Fishing Catch) and download. Based on your selection, you will download a .zip file containing: i) fishing effort/catch data for your model region, ii) dictionary to interpret names of fishing effort/catch data (based on the IMAS data portal), iii) Sea Around Us Project country codes file to translate country code to country names. 
+2. Under the ‘Fishing effort and catch data’ tab, select your regional model and the dataset to visualise (Fishing Effort/Fishing Catch) and download. Based on your selection, you will download a `.zip` folder containing: i) fishing effort/catch data for your model region, ii) dictionary to interpret names of fishing effort/catch data (based on the IMAS data portal), iii) Sea Around Us Project country codes file to translate country code to country names. 
    
 3. An example script to process fishing effort data can be found [here](https://github.com/Fish-MIP/Fishing_effort-regional_workflow/blob/main/get_prep_fishing.qmd). The example provided is for the Baltic Sea Mizer model, but it can be adapted to any region.
 
