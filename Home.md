@@ -29,7 +29,7 @@ To facilitate the implementation of the FishMIP3a workflow, the [FishMIP Regiona
 
 We asked modellers to complete the following tasks by the end of February 2025:
 
-1. Complete Regional model templates. To do this, you need to submit and [issue](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/issues). Make sure to select the [Regional Ecosystem Model documentation](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/issues/new?template=regional-ecosystem-model-documentation.md) issue option because it will ask specific information about your model.
+1. Complete Regional model templates. To do this, you need to submit an [issue](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/issues). Make sure to select the [Regional Ecosystem Model documentation](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/issues/new?template=regional-ecosystem-model-documentation.md) issue option because it will ask specific information about your model.
 
 2. Determine if bias correction is needed for your model. Check the shiny app, under the ‘Model outputs against observations’ tab, you can determine if you need perform bias correction. If yes, follow the guidelines in the [step 3 of the workflow](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/wiki#accessing-climate-data-from-the-shiny-app-step-3-of-workflow) to develop bias corrected time series to use as forcings on your model.
 
