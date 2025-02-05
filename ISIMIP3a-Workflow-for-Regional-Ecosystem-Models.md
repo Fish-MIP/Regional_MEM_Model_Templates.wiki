@@ -27,12 +27,17 @@ To facilitate the implementation of the FishMIP3a workflow, the [FishMIP Regiona
 
 ## Tasks and timelines
 
-1. To complete Regional model templates. [The issue template in this repository](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/issues) will allow you to submit information about your regional model. (https://url.za.m.mimecastprotect.com/s/CcFVCk5jm7SOQyQ8WIVhyTGrtXk). I added a link to this issue in the README file.
+We asked modellers to complete the following tasks by the end of February 2025:
 
+1. Complete Regional model templates. [The template in this repository](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/issues) will allow you to submit your model information. Choose the [Regional Ecosystem Model documentation](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/issues/new?template=regional-ecosystem-model-documentation.md) option.
+
+2. Determine if bias correction is needed for your model. Check the shiny app, under the ‘Model outputs against observations’ tab, you can determine if you need perform bias correction. If yes, follow the guidelines in 'Accessing climate data (step 3) from the Shiny app' to develop bias corrected time series to use as forcings on your model.
+
+3. Map the fleets and functional groups from the global effort and catch data (see Accessing fishing data (step 5) from the Shiny app) to the fleets and functional groups in your model. Follow the guidelines [here](https://drive.google.com/file/d/1-Mf3Z7cDgTOcOV14Y90wzDjhKCn8VqMc/view?usp=drive_link) to determine if the global effort is suitable for your model area.
 
 ## Regional modellers online meetings
 
-We have scheduled monthly meetings to work together to implement the 3a protocol for regional models.Click on the dates below to access notes about our regional modellers meetings.  
+We have scheduled monthly meetings to work together to implement the 3a protocol for regional models. Click on the dates below to access notes about our regional modellers meetings.  
 
 * [Meeting December 2024](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/wiki/Meeting-2025%E2%80%9001%E2%80%9001)
 * Meeting January 2025
