@@ -31,9 +31,9 @@ We asked modellers to complete the following tasks by the end of February 2025:
 
 1. Complete Regional model templates. To do this, you need to submit and [issue](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/issues). Make sure to select the [Regional Ecosystem Model documentation](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/issues/new?template=regional-ecosystem-model-documentation.md) issue option because it will ask specific information about your model.
 
-2. Determine if bias correction is needed for your model. Check the shiny app, under the ‘Model outputs against observations’ tab, you can determine if you need perform bias correction. If yes, follow the guidelines in 'Accessing climate data (step 3) from the Shiny app' to develop bias corrected time series to use as forcings on your model.
+2. Determine if bias correction is needed for your model. Check the shiny app, under the ‘Model outputs against observations’ tab, you can determine if you need perform bias correction. If yes, follow the guidelines in the [step 3 of the workflow](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/wiki#accessing-climate-data-from-the-shiny-app-step-3-of-workflow) to develop bias corrected time series to use as forcings on your model.
 
-3. Map the fleets and functional groups from the global effort and catch data (see Accessing fishing data (step 5) from the Shiny app) to the fleets and functional groups in your model. Follow the guidelines [here](https://drive.google.com/file/d/1-Mf3Z7cDgTOcOV14Y90wzDjhKCn8VqMc/view?usp=drive_link) to determine if the global effort is suitable for your model area.
+3. Map the fleets and functional groups from the global effort and catch data (see [step 5 of the workflow](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/wiki#accessing-fishing-data-from-the-shiny-app-step-5-of-workflow)) to the fleets and functional groups in your model. Follow the guidelines [here](https://drive.google.com/file/d/1-Mf3Z7cDgTOcOV14Y90wzDjhKCn8VqMc/view?usp=drive_link) to determine if the global effort is suitable for your model area.
 
 ## Regional modellers online meetings
 
