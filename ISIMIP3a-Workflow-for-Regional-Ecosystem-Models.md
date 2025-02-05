@@ -39,5 +39,5 @@ We asked modellers to complete the following tasks by the end of February 2025:
 
 We have scheduled monthly meetings to work together to implement the 3a protocol for regional models. Click on the dates below to access notes about our regional modellers meetings.  
 
-* [Meeting December 2024](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/wiki/Meeting-2025%E2%80%9001%E2%80%9001)
-* Meeting January 2025
+* [Meeting December 2024](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/wiki/Regional-Modellers-Meeting-Notes#meeting-december-2024)
+* [Meeting January 2025](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/wiki/Regional-Modellers-Meeting-Notes#meeting-january-2025)
