@@ -3,7 +3,7 @@
 We will update this site with information about the FishMIP3a Workflow for Regional Ecosystem Models described [here](https://github.com/Fish-MIP/FishMIP2.0_ISIMIP3a).
 
 ## Implementation workflow
-To facilitate the implementation of the FishMIP3a workflow, the [FishMIP Regional Climate Forcing Data Explorer](https://rstudio.global-ecosystem-model.cloud.edu.au/shiny/FishMIP_Input_Explorer/). Our implementation workflow consists of [nine steps](https://github.com/Fish-MIP/FishMIP_regions/blob/main/outputs/FishMIP_regional_model_workflow.png). Steps 3 and 5 are considered the most challenging steps of the workflow and a number of specific guidelines and sub-steps have been developed to ensure the standardised application of our protocol. More information on these sub-steps can be found [here] ().
+To facilitate the implementation of the FishMIP3a workflow, the [FishMIP Regional Climate Forcing Data Explorer](https://rstudio.global-ecosystem-model.cloud.edu.au/shiny/FishMIP_Input_Explorer/) was developed. Our implementation workflow consists of [nine steps](https://github.com/Fish-MIP/FishMIP_regions/blob/main/outputs/FishMIP_regional_model_workflow.png). Steps 3 and 5 are considered the most challenging steps of the workflow and a number of specific guidelines and sub-steps have been developed to ensure the standardised application of our protocol. More information on these sub-steps can be found [here](https://drive.google.com/file/d/1-Mf3Z7cDgTOcOV14Y90wzDjhKCn8VqMc/view?usp=drive_link).
 
 ### Accessing climate data (step 3) from the Shiny app
 
@@ -11,19 +11,23 @@ To facilitate the implementation of the FishMIP3a workflow, the [FishMIP Regiona
 
 2. Under the ‘GFDL model outputs’ tab, select your regional model, the environmental variable (e.g., Sea water Potential Temperature) of interest and any depth bin. Please note the shiny app offers data for the entire water column as a download. You will download a .zip file containing a .Zarr file with temperature data from 1961-2010 for your model area. Please check the ‘About’ tab on the Shiny app for more info on Zarr files. 
 
-3. Under the ‘Model outputs against observations’ tab, select your regional model, the environmental variable (Sea water Potential Temperature) and any depth bin. You will download a .zip file containing: a monthly climatology from i) GFDL and ii) World Ocean Atlas from 1981-2010 for the entire water column, iii) the depth and iv) area of each grid point within your model area. 
+3. Under the ‘Model outputs against observations’ tab, select your regional model, the environmental variable (Sea water Potential Temperature) and any depth bin. You will download a .zip file containing a monthly climatology from i) GFDL and ii) World Ocean Atlas from 1981-2010 for the entire water column, iii) the depth and iv) the area of each grid point within your model area. 
 
 4. If your model is non-spatial, use this [example script](https://github.com/kortegac/Bias_corrected_timeseries/blob/main/scripts/Baltic_Sea_biascorrection_temperature.Rmd) to process the data downloaded from the shiny app. The example provided is for the Baltic Sea Mizer model using seawater temperature at 2.5 m depth.
 
-5. If your model is spatial and depth resolved, use this [example script](https://github.com/kortegac/Bias_corrected_timeseries/blob/main/scripts/southernBenguela_biascorrection_temperature_polygons.Rmd) to process the data downloaded from the shiny app. The example provided is for the southern Benguela Atlantis model, in which the model area is divided into 18 model polygons and has from one to four depth layers.
+5. If your model is spatial and depth-resolved, use this [example script](https://github.com/kortegac/Bias_corrected_timeseries/blob/main/scripts/southernBenguela_biascorrection_temperature_polygons.Rmd) to process the data downloaded from the shiny app. The example provided is for the southern Benguela Atlantis model, in which the model area is divided into 18 model polygons and has from one to four depth layers.
 
 ### Accessing fishing data (step 5) from the Shiny app
 
 1. Go to the [FishMIP Data Explorer.](https://rstudio.global-ecosystem-model.cloud.edu.au/shiny/FishMIP_Input_Explorer/)
 
-2. Under the ‘Fishing effort and catch data’ tab, select your regional model, the dataset to visualise (Fishing Effort/Fishing Catch) and download. Based on your selection, you will download a .zip file containing: i) fishing effort/catch data for your model region, ii) dictionary to interpret names of fishing effort/catch data (based on the IMAS data portal), iii) Sea Around Us Project country codes file to translate country code to country names. 
+2. Under the ‘Fishing effort and catch data’ tab, select your regional model and the dataset to visualise (Fishing Effort/Fishing Catch) and download. Based on your selection, you will download a .zip file containing: i) fishing effort/catch data for your model region, ii) dictionary to interpret names of fishing effort/catch data (based on the IMAS data portal), iii) Sea Around Us Project country codes file to translate country code to country names. 
    
 3. An example script to process fishing effort data can be found [here](https://github.com/Fish-MIP/Fishing_effort-regional_workflow/blob/main/get_prep_fishing.qmd). The example provided is for the Baltic Sea Mizer model.
+
+## Tasks and timelines
+
+1. To complete Regional model templates. [The issue template in this repository](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/issues) will allow you to submit information about your regional model. (https://url.za.m.mimecastprotect.com/s/CcFVCk5jm7SOQyQ8WIVhyTGrtXk). I added a link to this issue in the README file.
 
 
 ## Regional modellers online meetings
