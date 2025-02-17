@@ -23,7 +23,10 @@ To facilitate the implementation of the FishMIP3a workflow, the [FishMIP Regiona
 
 2. Under the ‘Fishing effort and catch data’ tab, select your regional model and the dataset to visualise (Fishing Effort/Fishing Catch) and download. Based on your selection, you will download a `.zip` folder containing: i) fishing effort/catch data for your model region, ii) dictionary to interpret names of fishing effort/catch data (based on the IMAS data portal), iii) Sea Around Us Project country codes file to translate country code to country names. 
    
-3. An example script to process fishing effort data can be found [here](https://github.com/Fish-MIP/Fishing_effort-regional_workflow/blob/main/get_prep_fishing.qmd). The example provided is for the Baltic Sea Mizer model, but it can be adapted to any region.
+3. If you need more information about the gear and functional group codes in the effort and catch dataset, please check this [link](https://data.imas.utas.edu.au/attachments/5c4590d3-a45a-4d37-bf8b-ecd145cb356d/Codes.xlsx). If you have any questions, please let us know.
+
+4. An example script to process fishing effort data can be found [here](https://github.com/Fish-MIP/Fishing_effort-regional_workflow/blob/main/get_prep_fishing.qmd). The example provided is for the Baltic Sea Mizer model, but it can be adapted to any region.
+
 
 ## Tasks and timelines
 
