@@ -44,3 +44,4 @@ We have scheduled monthly meetings to work together to implement the 3a protocol
 
 * [Meeting December 2024](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/wiki/Regional-Modellers-Meeting-Notes#meeting-december-2024)
 * [Meeting January 2025](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/wiki/Regional-Modellers-Meeting-Notes#meeting-january-2025)
+* [Meeting February 2025](https://github.com/Fish-MIP/Regional_MEM_Model_Templates/wiki/Regional-Modellers-Meeting-Notes#meeting-february-2025)
