@@ -12,7 +12,7 @@ Slides from [February meeting](https://drive.google.com/file/d/1o1h2SvuatT3UW4sa
 
 # Meeting March 2025
 
-Slides from [March meeting (https://docs.google.com/presentation/d/1lNUirNFmrJZ1fFoprXDpfnkPwsBD21r1/edit?usp=drive_link&ouid=112996235143690772516&rtpof=true&sd=true)]
+Slides from [March meeting] (https://docs.google.com/presentation/d/1lNUirNFmrJZ1fFoprXDpfnkPwsBD21r1/edit?usp=drive_link&ouid=112996235143690772516&rtpof=true&sd=true)]
 
 # Meeting May 2025
 
