@@ -20,4 +20,4 @@ Slides from [April meeting](https://drive.google.com/file/d/1TkZASsKZxTvgFfykjlZ
 
 # Meeting May 2025
 
-Slides from [May meeting](https://drive.google.com/file/d/1lSE7kVElwVdsNyTH0wcvTkH677aYZ0hk/view?usp=drive_link)
+Slides from [May meeting](https://drive.google.com/file/d/1mi6ZS8s_exRpStnN-gnt4eXK6mWA7-v_/view?usp=drive_link)
